@@ -6,5 +6,5 @@ React-приложение для просмотра текущей погоды
 
 1. Клонируйте репозиторий:
 ```bash
-git clone https://github.com/ВАШ_USERNAME/weather-app.git
+git clone https://github.com/NikTikJK/weather-app.git
 cd weather-app
